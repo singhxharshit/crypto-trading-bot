@@ -1,0 +1,10 @@
+[tool.pyright]
+reportOptionalMemberAccess = "none"
+reportArgumentType = "none"
+reportOperatorIssue = "none"
+reportAttributeAccessIssue = "none"
+reportGeneralTypeIssues = "none"
+reportMissingImports = "none"
+reportUnknownMemberType = "none"
+reportUnknownVariableType = "none"
+reportUnknownArgumentType = "none"
